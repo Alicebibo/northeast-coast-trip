@@ -2,17 +2,17 @@
 import pathlib
 here = pathlib.Path(__file__).parent
 src = (here.parent / "東北角一日遊行程.html").read_text(encoding="utf-8")
-V = 1  # 換縮圖時加一
+V = 2  # 換縮圖時加一
 URL = "https://alicebibo.github.io/northeast-coast-trip/"
 head = f'''<!doctype html>
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="過年開車走東北角：八斗子、深澳小卷海鮮、水湳洞海景咖啡、鼻頭角步道、正濱漁港、基隆廟口。">
+<meta name="description" content="過年北部一日遊兩個方案：開車走東北角吃深澳海鮮、喝海景咖啡；或搭捷運纜車上貓空喝茶看夜景。">
 <meta property="og:type" content="website">
-<meta property="og:title" content="東北角海線一日遊｜深澳海鮮＋海景咖啡">
-<meta property="og:description" content="八斗子看海、深澳吃小卷、水湳洞喝咖啡、鼻頭角散步，晚上回基隆廟口。">
+<meta property="og:title" content="過年北部一日遊｜東北角海鮮 or 貓空茶山">
+<meta property="og:description" content="方案 A 開車去東北角吃小卷、看海喝咖啡；方案 B 搭纜車上貓空，指南宮拜拜、茶餐配夜景。">
 <meta property="og:url" content="{URL}">
 <meta property="og:image" content="{URL}cover.jpg?v={V}">
 <meta property="og:image:width" content="1200">
