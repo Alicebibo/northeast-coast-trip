@@ -12,7 +12,7 @@ head = f'''<!doctype html>
 <meta name="description" content="過年北部一日遊兩個方案：開車走東北角吃深澳海鮮、喝海景咖啡；或搭捷運纜車上貓空喝茶看夜景。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="過年北部一日遊｜東北角海鮮 or 貓空茶山">
-<meta property="og:description" content="方案 A 開車去東北角吃小卷、看海喝咖啡；方案 B 搭纜車上貓空，指南宮拜拜、茶餐配夜景。">
+<meta property="og:description" content="方案 A 開車去東北角吃小卷、看海喝咖啡；方案 B 逛動物園看熊貓，再搭纜車上貓空吃茶餐配夜景。">
 <meta property="og:url" content="{URL}">
 <meta property="og:image" content="{URL}cover.jpg?v={V}">
 <meta property="og:image:width" content="1200">
